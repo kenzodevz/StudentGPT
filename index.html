@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentGPT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <button onclick="newChat()" class="new-chat-btn">+ New Chat</button>
+        </div>
+
+        <div class="chat-history" id="chatHistory"></div>
+        <button onclick="showMembers()">Members</button>
+    </div>
+    
+    <div class="chat-container">
+        <h2>StudentGPT</h2>
+
+        <div id="chatbox"></div>
+
+        <div class="input-area">
+            <textarea id="input" placeholder="Ask me anything..." onkeydown="handleKeyDown(event)"></textarea>
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+    </div>
+</div>
+
+<script>
+    function showMembers() {
+    const members = ["Mark Benson Operiano", "Lance Nebres", "Jeferson Nocete", "Rey Ermino"];
+    alert("Group Members:\n" + members.join("\n"));
+}
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>
